@@ -1,0 +1,51 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter Number1:  ");
+        int Number1 = sc.nextInt();
+
+        System.out.print("Enter Number2:  ");
+        int Number2 = sc.nextInt();
+
+        // 1. Arithmetic operations
+        System.out.println("Sum = " + (Number1 + Number2));
+        System.out.println("Difference = " + (Number1 - Number2));
+        System.out.println("Product = " + (Number1 * Number2));
+        
+        // Handle potential division by zero
+        if (Number2 != 0) {
+            System.out.println("Remainder = " + (Number1 % Number2)); } 
+        else 
+            { System.out.println("Remainder = Cannot divide by zero"); }
+
+        // 2. If conditions
+        if (Number1 > Number2) {
+            System.out.println("Number1 is greater");
+        } else if (Number2 > Number1) {
+            System.out.println("Number2 is greater");
+        } else {
+            System.out.println("Both numbers are equal"); }
+
+        // 3. Logical operators
+        if (Number1 > 0 && Number2 > 0) {
+            System.out.println("Both are positive");
+        } else if (Number1 > 0 || Number2 > 0) {
+            System.out.println("One is positive");
+        } else {
+            System.out.println("No positives"); }
+
+        // 4. Ternary operator
+        System.out.println  
+        ( (Number1 > Number2) ? "Number1 is greater" : 
+          (Number2 > Number1) ? "Number2 is greater" : 
+          "Both are equal" );
+
+        System.out.println
+        ( (Number1 % 2 == 0) ? "Number1 is even" : "Number1 is odd" );
+        
+        sc.close();
+    }
+}
